@@ -1,16 +1,76 @@
-## Hi there 👋
+<h1 align="center">Hi there, I'm Rian Emilio 👋</h1>
+<h3 align="center">A Full-Stack & Data Science Enthusiast</h3>
 
-<!--
-**rianemilio/rianemilio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  I'm passionate about building complete and impactful digital solutions. <br/>
+  My focus is at the intersection of web development and data science, where I enjoy turning complex problems <br/>
+  into elegant, efficient, and user-centric applications.
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages and Tools:
+
+<p align="left">
+  <strong>Frontend:</strong><br>
+  <a href="https://reactjs.org/" target="_blank"> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="react"/> </a>
+  <a href="https://angular.io" target="_blank"> <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="angular"/> </a>
+  <a href="https://www.typescriptlang.org/" target="_blank"> <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="typescript"/> </a>
+  <a href="https://tailwindcss.com/" target="_blank"> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="tailwind"/> </a>
+</p>
+
+<p align="left">
+  <strong>Backend:</strong><br>
+  <a href="https://www.python.org" target="_blank"> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="python"/> </a>
+  <a href="https://www.djangoproject.com/" target="_blank"> <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="django"/> </a>
+  <a href="https://flask.palletsprojects.com/" target="_blank"> <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="flask"/> </a>
+  <a href="https://fastapi.tiangolo.com/" target="_blank"> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="fastapi"/> </a>
+</p>
+
+<p align="left">
+  <strong>Databases:</strong><br>
+  <a href="https://www.postgresql.org" target="_blank"> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="postgresql"/> </a>
+  <a href="https://www.mongodb.com/" target="_blank"> <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="mongodb"/> </a>
+</p>
+
+<p align="left">
+  <strong>Data Science & MLOps:</strong><br>
+  <a href="https://pandas.pydata.org/" target="_blank"> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/> </a>
+  <a href="https://scikit-learn.org/" target="_blank"> <img src="https://img.shields.io/badge/scikit--learn-%23F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn"/> </a>
+  <a href="https://mlflow.org/" target="_blank"> <img src="https://img.shields.io/badge/MLflow-0796F5?style=for-the-badge&logo=mlflow&logoColor=white" alt="mlflow"/> </a>
+  <a href="https://www.docker.com/" target="_blank"> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="docker"/> </a>
+</p>
+
+---
+
+## 📂 My Projects
+
+Here are a few projects that showcase my skills.
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Churn Prediction: End-to-End ML Pipeline</h3>
+      <p>An MLOps project to predict customer churn. The pipeline tracks experiments with <strong>MLflow</strong> and deploys the model as a containerized API using <strong>FastAPI</strong> and <strong>Docker</strong>.</p>
+      <a href="https://github.com/rianemilio/churn-prediction"><strong>View on GitHub →</strong></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>HTTP Web Server in C</h3>
+      <p>A simple HTTP server built from scratch in pure <strong>C</strong> with no external libraries. It handles GET requests and serves static files, demonstrating foundational programming concepts.</p>
+      <a href="https://github.com/rianemilio/http-server-c"><strong>View on GitHub →</strong></a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📊 My GitHub Stats
+
+<p align="center">
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img align="center" src="https://github-readme-stats.vercel.app/api?username=rianemilio&show_icons=true&rank_icon=github&theme=transparent" />
+  </a>
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rianemilio&layout=donut&theme=transparent" />
+  </a>
+</p>
