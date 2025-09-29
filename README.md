@@ -47,20 +47,35 @@
 
 Here are a few projects that showcase my skills.
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Churn Prediction: End-to-End ML Pipeline</h3>
-      <p>An MLOps project to predict customer churn. The pipeline tracks experiments with <strong>MLflow</strong> and deploys the model as a containerized API using <strong>FastAPI</strong> and <strong>Docker</strong>.</p>
-      <a href="https://github.com/rianemilio/churn-prediction"><strong>View on GitHub →</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>HTTP Web Server in C</h3>
-      <p>A simple HTTP server built from scratch in pure <strong>C</strong> with no external libraries. It handles GET requests and serves static files, demonstrating foundational programming concepts.</p>
-      <a href="https://github.com/rianemilio/http-server-c"><strong>View on GitHub →</strong></a>
-    </td>
-  </tr>
-</table>
+<details>
+<summary><strong>Churn Prediction: End-to-End ML Pipeline</strong></summary>
+<br>
+<p>An MLOps project to predict customer churn, deploying a model as a containerized API.</p>
+<p>
+  <a href="https://mlflow.org/" target="_blank"><img src="https://img.shields.io/badge/MLflow-0796F5?style=for-the-badge&logo=mlflow&logoColor=white" alt="mlflow"/></a>
+  <a href="https://fastapi.tiangolo.com/" target="_blank"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="fastapi"/></a>
+  <a href="https://www.docker.com/" target="_blank"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="docker"/></a>
+</p>
+
+<p>
+  <a href="https://github.com/rianemilio/churn-prediction"><strong>View on GitHub →</strong></a>
+</p>
+
+</details>
+
+<details>
+<summary><strong>HTTP Web Server in C</strong></summary>
+<br>
+<p>A simple HTTP server built from scratch in pure C to handle GET requests and serve static files.</p>
+<p>
+  <a href="https://en.wikipedia.org/wiki/C_(programming_language)" target="_blank"><img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="c"/></a>
+</p>
+
+<p>
+  <a href="https://github.com/rianemilio/http-server-c"><strong>View on GitHub →</strong></a>
+</p>
+
+</details>
 
 ---
 
