@@ -60,21 +60,21 @@ Here are a few projects that showcase my skills.
 <p>
   <a href="https://github.com/rianemilio/churn-prediction"><strong>View on GitHub →</strong></a>
 </p>
-
 </details>
 
 <details>
-<summary><strong>HTTP Web Server in C</strong></summary>
+<summary><strong>E-commerce Dashboard with Streamlit</strong></summary>
 <br>
-<p>A simple HTTP server built from scratch in pure C to handle GET requests and serve static files.</p>
+<p>An interactive and informative dashboard for analyzing e-commerce data, built with Streamlit.</p>
 <p>
-  <a href="https://en.wikipedia.org/wiki/C_(programming_language)" target="_blank"><img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="c"/></a>
+<a href="https://www.streamlit.io/" target="_blank"><img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="streamlit"/></a>
+<a href="https://pandas.pydata.org/" target="_blank"><img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/></a>
+<a href="https://matplotlib.org/" target="_blank"><img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=matplotlib&logoColor=white" alt="matplotlib"/></a>
+<a href="https://seaborn.pydata.org/" target="_blank"><img src="https://img.shields.io/badge/Seaborn-34495e?style=for-the-badge&logo=seaborn&logoColor=white" alt="seaborn"/></a>
 </p>
-
 <p>
-  <a href="https://github.com/rianemilio/http-server-c"><strong>View on GitHub →</strong></a>
+<a href="https://github.com/rianemilio/streamlit-ecommerce-dashboard"><strong>View on GitHub →</strong></a>
 </p>
-
 </details>
 
 ---
