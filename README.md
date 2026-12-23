@@ -81,10 +81,10 @@ Here are a few projects that showcase my skills.
 ## 📊 My GitHub Stats
 
 <p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
+  <a href="https://github.com/stats-organization/github-stats-extended">
     <img align="center" src="https://github-stats-extended.vercel.app/api?username=rianemilio&show_icons=true&rank_icon=github&theme=transparent" />
   </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
+  <a href="https://github.com/stats-organization/github-stats-extended">
     <img align="center" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rianemilio&layout=donut&theme=transparent" />
   </a>
 </p>
